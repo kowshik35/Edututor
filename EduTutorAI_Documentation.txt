@@ -1,0 +1,22 @@
+EduTutor AI Documentation
+
+Abstract:
+EduTutor AI is an AI-powered personalized education platform that uses generative models (IBM Watsonx/Granite) and integrates with Google Classroom and Pinecone vector DB to provide adaptive quizzes, feedback, and educator dashboards.
+
+System Architecture:
+- Data Layer: student dataset
+- AI Layer: IBM Watsonx / Granite LLM
+- LMS Layer: Google Classroom
+- Vector DB: Pinecone
+- Frontend: Streamlit
+
+Milestones:
+1. Requirements specification
+2. Environment initialization
+3. AI integration for quiz generation
+4. Google Classroom sync
+5. Pinecone vector DB integration
+6. Streamlit frontend UI
+
+Usage instructions:
+- Install requirements, place dataset at dataset/personalized_learning_dataset.csv, fill .env keys, run streamlit.
